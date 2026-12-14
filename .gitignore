@@ -3,3 +3,9 @@ __pycache__/
 *.blend[0-9]*
 blender-precision-control/assets/*output*/
 blender-precision-control/comparison*
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+runs/
+.work/
