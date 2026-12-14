@@ -2,6 +2,10 @@
 
 **Blender 精准控制 · 基础包** 是一个供 Codex 使用的建模技能。它帮助 AI 从参考图提取比例和尺寸，用 Blender Python 创建可编辑的模型，再用固定相机渲染并比较轮廓、局部区域和孔洞。
 
+## 青岚 · 角色建模效果
+
+![青岚角色模型的正面、侧面和背面渲染图](docs/images/qinglan-preview.png)
+
 ## 在 Codex 中使用
 
 将 [blender-precision-control](blender-precision-control/) 整个目录复制到 `~/.codex/skills/` 下。若已有同名技能，请先备份。开启新会话，附上参考图和已知尺寸，然后输入：
