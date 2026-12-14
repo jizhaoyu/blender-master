@@ -1,0 +1,7 @@
+{
+  "threshold":127,
+  "thresholds":{"iou_min":0.97,"boundary_p95_max":0.005,"landmark_max":0.01},
+  "regions":[{"name":"stem","box":[198,95,314,330],"required":true,"iou_min":0.97}],
+  "landmarks":[],
+  "holes":{"expected":0,"minimum_area":4}
+}

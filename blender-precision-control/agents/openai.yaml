@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender 精准控制"
+  short_description: "依据参考图建立可旋转三维模型，以固定相机、轮廓和结构测量反复校正"
+  default_prompt: "使用 $blender-precision-control 根据参考图建立完整三维模型，并输出多视图、测量结果和最佳 Blender 工程。"

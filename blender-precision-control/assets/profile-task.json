@@ -1,0 +1,10 @@
+{
+  "run_id":"profile-example-03","builder":"profile_builder.py","out_dir":"profile-output-03",
+  "params":{"profile":[[-1,0],[1,0],[1,0.4],[0.3,0.4],[0.3,1.7],[-0.3,1.7],[-0.3,0.4],[-1,0.4]],"depth":0.4},
+  "resolution":[512,512],"cameras":[
+    {"name":"front","eye":[0,-6,0.8],"target":[0,0,0.8],"ortho_scale":3},
+    {"name":"side","eye":[6,0,0.8],"target":[0,0,0.8],"ortho_scale":3},
+    {"name":"back","eye":[0,6,0.8],"target":[0,0,0.8],"ortho_scale":3},
+    {"name":"oblique","eye":[4,-6,3],"target":[0,0,0.8],"ortho_scale":3}
+  ]
+}

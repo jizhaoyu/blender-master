@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+*.blend[0-9]*
+blender-precision-control/assets/*output*/
+blender-precision-control/comparison*

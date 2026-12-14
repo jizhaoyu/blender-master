@@ -1,0 +1,87 @@
+[
+  {
+    "path": "blender-precision-control/agents/openai.yaml",
+    "sha256": "69a989998c86990ffd7b66abb0363d448a82d9bb4a2b6cf8182bf5c19b2bc17b",
+    "bytes": 327
+  },
+  {
+    "path": "blender-precision-control/assets/annotations.example.json",
+    "sha256": "17e78ad10a17c3d4a2d4defa0bca007f5e4dc91aad1565466825bdd82e41b27f",
+    "bytes": 246
+  },
+  {
+    "path": "blender-precision-control/assets/builder.py",
+    "sha256": "41aaca66121b3f8d319c62422ae3ced16edd0fc1a2afd2603f6cd0d6e44caffe",
+    "bytes": 826
+  },
+  {
+    "path": "blender-precision-control/assets/profile-task.json",
+    "sha256": "8f7767694fd26b8a811190cbfa275ffa22f00741295a740d153145e02e1e6204",
+    "bytes": 540
+  },
+  {
+    "path": "blender-precision-control/assets/profile_builder.py",
+    "sha256": "1fc6769cf8ed8fc48325b8aee85a4f60507d96d401de4f0a97b246884748c4bf",
+    "bytes": 3296
+  },
+  {
+    "path": "blender-precision-control/assets/reference-contract.example.json",
+    "sha256": "037de9b23209818795d38c520888871b5c56ada03b9f2b048fed94d5239542dd",
+    "bytes": 1263
+  },
+  {
+    "path": "blender-precision-control/assets/reference-profile.png",
+    "sha256": "8ae1495e8918dda15ab72b2d6d908ccc478a7052a8f60e6eb796da7779036466",
+    "bytes": 111791
+  },
+  {
+    "path": "blender-precision-control/assets/task.json",
+    "sha256": "9c3f75f23fb345a7e83a913c08459581a692b8e0ea79c586bc30bb769d97f431",
+    "bytes": 504
+  },
+  {
+    "path": "blender-precision-control/references/contracts.md",
+    "sha256": "9244486ecf01a72d4504c7fca1100f7f72b632efc8213de12c52d3b3f50abd6c",
+    "bytes": 3999
+  },
+  {
+    "path": "blender-precision-control/references/controls.md",
+    "sha256": "aac2bdc73abb5c219ef89caa01cb756bfc74d3b32c7443405f834b981b906cb8",
+    "bytes": 6299
+  },
+  {
+    "path": "blender-precision-control/references/evaluation.md",
+    "sha256": "d93bd7023912cf4cd4e154f13bdf3bcbb8e415e122e07a0f93bf424b2c79f5bd",
+    "bytes": 5068
+  },
+  {
+    "path": "blender-precision-control/references/measurement.md",
+    "sha256": "390575f521d4cd8383c4f7f8d4e0504c21355aa3688644cd040dfce27e5e369c",
+    "bytes": 3216
+  },
+  {
+    "path": "blender-precision-control/references/validated-scope.md",
+    "sha256": "be67604ce574085e501f1f4ea13e474dda1a7e0fd5209084b28cc053bf47fb10",
+    "bytes": 1251
+  },
+  {
+    "path": "blender-precision-control/references/workflow.md",
+    "sha256": "9abe10fec17468c9d6df0a0ef37b3a460e8fa36c857d692071ad5d3beb033aad",
+    "bytes": 6508
+  },
+  {
+    "path": "blender-precision-control/scripts/blender_task.py",
+    "sha256": "cad5a08c1117e1eaecb182fa51416c5d8d3b26f74559356a88e98bc47b3fa44c",
+    "bytes": 29670
+  },
+  {
+    "path": "blender-precision-control/scripts/compare_projection.py",
+    "sha256": "062ce77ab51ec28594979cd8aa3e02980ffcfb0d2a0d136e16eb885f7ada3db8",
+    "bytes": 15373
+  },
+  {
+    "path": "blender-precision-control/SKILL.md",
+    "sha256": "0608ee37b542b2623ec821178ebc3eff28e8f8718863fd5a9da80ade5a701bf2",
+    "bytes": 3267
+  }
+]

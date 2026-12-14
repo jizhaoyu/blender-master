@@ -1,0 +1,13 @@
+{
+  "version":1,
+  "task":"Measured T-profile example; supplied design scale, single observable view",
+  "coordinate_system":{"up":"Z","front_view_axis":"-Y","unit":"m","pixel_origin":"top-left oriented image pixel center"},
+  "views":[{"id":"front","image":"reference-profile.png","sha256":"8ae1495e8918dda15ab72b2d6d908ccc478a7052a8f60e6eb796da7779036466","width":512,"height":512,"mask_mode":"alpha","camera":{"type":"ORTHO","eye":[0,-6,0.8],"target":[0,0,0.8],"ortho_scale":3},"annotation_uncertainty_px":1}],
+  "known_dimensions":[{"name":"overall_width","value":2,"unit":"m","source":"supplied example design scale"}],
+  "semantic_parts":[{"id":"stem","required":true,"evidence":"front silhouette; corresponding ROI in annotations.example.json"},{"id":"base","required":true,"evidence":"front silhouette"}],
+  "holes":[{"id":"front-projected-hole-count","expected":0,"scope":"projection only"}],
+  "authority":{"primary":["front"],"reason":"only supplied view"},
+  "conflicts":[],
+  "hidden_assumptions":[{"parameter":"depth","value":0.4,"unit":"m","status":"UNOBSERVABLE","basis":"editable constant-depth completion; not measured from front"}],
+  "acceptance":{"iou_min":0.97,"boundary_p95_max":0.005,"landmark_max":0.01,"frozen_before_comparison":true}
+}
